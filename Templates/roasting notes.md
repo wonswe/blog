@@ -8,6 +8,7 @@ tags:
 ---
 #### 생두: Brazil Cerrado NY2 SC17/18 FC Natural
 #### 지역: Cerrado 세하도
+#### 재배고도: 1,000m - 1,800m
 #### 품종: Catuai, Acaia, Mundo Novo
 #### 가공: Natural 내추럴
 ----

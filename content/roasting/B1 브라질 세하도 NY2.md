@@ -5,9 +5,13 @@ tags:
   - 브라질
   - 내추럴
   - E800
+  - v-catuai
+  - v-acaia
+  - v-mundo_novo
 ---
 #### 생두: Brazil Cerrado NY2 SC17/18 FC Natural
 #### 지역: Cerrado 세하도
+#### 재배고도: 1,000m
 #### 품종: Catuai, Acaia, Mundo Novo
 #### 가공: Natural 내추럴
 ----
@@ -33,4 +37,4 @@ tags:
 | :-----: | :----------: | :----: | :-----------: | ------ |
 | Natural |  205-210°C   | 12-14% |     8-13      | 60-65  |
 | Washed  |  200-205°C   | 11-13% |     8-13      | 60-65  |
-![[B1-Brazil-Cerrado-NY2.png]]
+![[B1 Brazil Cerrado NY2.png]]

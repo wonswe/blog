@@ -10,6 +10,7 @@ tags:
 ---
 #### 생두: 케냐 AA Fully Washed SL28, Ruiru11
 #### 지역: Kirinyaga, Nyeri
+#### 재배고도: 1,700m
 #### 품종: SL28, Ruiru11
 #### 가공: Fully Washed
 ----

@@ -5,9 +5,13 @@ tags:
   - 브라질
   - 내추럴
   - E800
+  - v-catuai
+  - v-acaia
+  - v-mundo_novo
 ---
 #### 생두: Brazil Cerrado NY2 SC17/18 FC Natural
 #### 지역: Cerrado 세하도
+#### 재배고도: 1,000m
 #### 품종: Catuai, Acaia, Mundo Novo
 #### 가공: Natural 내추럴
 ----
@@ -26,4 +30,4 @@ tags:
 황설탕, 카라멜, 약간의 탄맛, 견과류  
 #### thoughts
 권장 첫 크랙 RoR이 8에서 13 사이인데 13으로 너무 높았다. 3분정도 지점에서 BTRoR이 조금 가파르게 하락하는데 이때 댐퍼를 3으로 내리든 화력을 0.7로 올리든 해야 할지.. 근데 그것과는 별개로 BT가 빠르게 올라갔고 첫 크랙도 좀 빠른 느낌이 있어서 화력을 7분대까지 유지하다가 0.5로 내려서 BTRoR을 조금 더 원만하게 떨어뜨리면서 첫 크랙을 뒤로 밀고 첫 크랙 후에 10도정도 올랐을 때 배출하는 것이 좋을지도..
-![[B2-Brazil-Cerrado-NY2.png]]
+![[B2 Brazil Cerrado NY2.png]]
